@@ -1,2 +1,4 @@
 R-CNN/detector/__pycache__/
 R-CNN/models/logs/*
+R-CNN/.venv/
+R-CNN/.python-version
